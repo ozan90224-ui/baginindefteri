@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bâgî'nin Defteri | Şiirler</title>
+<meta name="description" content="Bâgî'nin Defteri. Aşkın, hüznün ve umudun kelimelerle buluştuğu yer.">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #171313;
+  --panel: #241c1b;
+  --gold: #d9b994;
+  --text: #f0e2d1;
+  --muted: #b9a18d;
+  --line: #604a3d;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(23,19,19,.96);
+  border-bottom: 1px solid var(--line);
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-style: italic;
+  text-decoration: none;
+}
+
+nav { display: flex; gap: 28px; }
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  transition: .3s;
+}
+
+nav a:hover { color: var(--gold); }
+
+.hero {
+  min-height: 570px;
+  padding: 100px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 75% 20%, #765342 0%, transparent 35%),
+    radial-gradient(ellipse at 20% 90%, #553329 0%, transparent 40%),
+    linear-gradient(135deg, #211819, #3b2827 55%, #171313);
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-content { max-width: 760px; }
+
+.hero .eyebrow {
+  color: var(--gold);
+  letter-spacing: 5px;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 8vw, 88px);
+  font-weight: 500;
+  font-style: italic;
+  margin: 20px 0;
+}
+
+.ornament {
+  color: var(--gold);
+  font-size: 27px;
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: clamp(21px, 3vw, 27px);
+  font-style: italic;
+  color: #e0c9b2;
+  line-height: 1.5;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 35px;
+  border: 1px solid var(--gold);
+  border-radius: 40px;
+  padding: 12px 30px;
+  color: var(--text);
+  text-decoration: none;
+  transition: .3s;
+}
+
+.button:hover {
+  background: var(--gold);
+  color: var(--bg);
+}
+
+section { padding: 75px 8%; }
+
+.section-title {
+  text-align: center;
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-style: italic;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: linear-gradient(145deg, #302321, #1d1818);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 32px;
+  min-height: 210px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+  font-size: 27px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #d8c5b3;
+  line-height: 1.6;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.poem {
+  max-width: 720px;
+  margin: 20px auto;
+  padding: 35px;
+  text-align: center;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.poem h3 {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.poem p {
+  line-height: 1.9;
+  white-space: pre-line;
+  font-size: 21px;
+}
+
+.about {
+  max-width: 760px;
+  margin: auto;
+  text-align: center;
+  line-height: 1.8;
+  font-size: 22px;
+}
+
+.contact {
+  text-align: center;
+  line-height: 2;
+}
+
+.contact a { color: var(--gold); }
+
+footer {
+  text-align: center;
+  border-top: 1px solid var(--line);
+  padding: 28px 15px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+footer .motto {
+  color: var(--gold);
+  font-size: 22px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+@media(max-width: 750px) {
+  header { flex-direction: column; gap: 15px; }
+  nav { gap: 16px; flex-wrap: wrap; justify-content: center; }
+  nav a { font-size: 17px; }
+  .cards { grid-template-columns: 1fr; }
+  section { padding: 55px 7%; }
+  .hero { min-height: 480px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="#anasayfa">✒ Bâgî'nin Defteri</a>
+  <nav>
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#siirler">Şiirler</a>
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="anasayfa">
+    <div class="hero-content">
+      <div class="eyebrow">Bir kalemin sessiz dünyası</div>
+      <h1>Bâgî'nin Defteri</h1>
+      <div class="ornament">❧ ✦ ❧</div>
+      <p>Kelimelerin en zarif hâliyle,<br>
+      duyguların en derin yerinde buluştuğu yer...</p>
+      <a class="button" href="#siirler">Şiirleri Keşfet&nbsp; →</a>
+    </div>
+  </div>
+
+  <section>
+    <h2 class="section-title">Defterin Sayfaları</h2>
+    <p class="section-subtitle">Her sayfada başka bir duygu, her mısrada başka bir hikâye...</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>❧ Şiirler</h3>
+        <p>Aşkın, hüznün ve umudun mısraları...</p>
+        <a href="#siirler">Şiirlere Göz At →</a>
+      </div>
+
+      <div class="card">
+        <h3>✧ Hakkımda</h3>
+        <p>Bu defterin sahibi, Bâgî kimdir?</p>
+        <a href="#hakkimda">Daha Fazla →</a>
+      </div>
+
+      <div class="card">
+        <h3>✉ İletişim</h3>
+        <p>Düşüncelerini ve yorumlarını benimle paylaş...</p>
+        <a href="#iletisim">Mesaj Gönder →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="siirler">
+    <h2 class="section-title">Şiirlerim</h2>
+    <p class="section-subtitle">Kalemden dökülenler, kalpte kalanlar...</p>
+
+    <div class="poem">
+      <h3>İlk Sayfa</h3>
+      <p>Henüz bu sayfada bir şiir yok.
+Şairin kelimeleri bekleniyor...
+
+Belki bir aşk, belki bir hasret,
+Belki de anlatılmayı bekleyen bir hikâye.</p>
+    </div>
+  </section>
+
+  <section id="hakkimda">
+    <h2 class="section-title">Bâgî Kimdir?</h2>
+    <div class="about">
+      <p>
+        Burası kelimelerin sığınağı, duyguların sessiz evidir.
+        Bâgî'nin Defteri; söylenemeyenlerin mısralara,
+        hissedilenlerin kelimelere dönüştüğü küçük bir dünyadır.
+      </p>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <h2 class="section-title">İletişim</h2>
+    <div class="contact">
+      <p>Bir düşüncen, bir yorumun veya paylaşmak istediğin bir sözün mü var?</p>
+      <p>Benimle iletişime geçebilirsin.</p>
+      <p>✉ E-posta: E-posta adresini buraya ekle</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="motto">Güzel söz, daima yolunu bulur... ❧</div>
+  © 2026 Bâgî'nin Defteri. Tüm hakları saklıdır.
+</footer>
+
+</body>
+</html>
