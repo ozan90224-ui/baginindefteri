@@ -4,164 +4,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bâgînindefteri | Kelimelerin Sığınağı</title>
+<title>Bâgînindefteri</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
- background:#100b0e;
- color:#eee1df;
- font-family:Georgia,serif;
-}
-header{
- background:linear-gradient(135deg,#100b0e,#3b101e);
- text-align:center;
- padding:85px 20px 65px;
- border-bottom:1px solid #76505a;
-}
-.logo{
- color:#d6b18b;
- font-size:clamp(42px,8vw,75px);
- font-weight:normal;
- letter-spacing:3px;
-}
-.subtitle{
- color:#c6a0a5;
- font-style:italic;
- margin-top:18px;
- letter-spacing:2px;
-}
-nav{
- position:sticky;
- top:0;
- z-index:5;
- background:#170e13;
- text-align:center;
- padding:18px 10px;
- border-bottom:1px solid #472a35;
-}
-nav a{
- color:#d6b18b;
- text-decoration:none;
- margin:0 14px;
- font-size:15px;
- transition:.3s;
-}
+body{background:#100b0e;color:#eee1df;font-family:Georgia,serif}
+header{text-align:center;padding:75px 15px;background:linear-gradient(135deg,#100b0e,#401321);border-bottom:1px solid #76505a}
+.logo{font-size:clamp(42px,8vw,72px);color:#d6b18b;letter-spacing:3px;font-weight:normal}
+header p{color:#c6a0a5;font-style:italic;margin-top:15px}
+nav{position:sticky;top:0;background:#170e13;text-align:center;padding:18px;z-index:5;border-bottom:1px solid #472a35}
+nav a{color:#d6b18b;text-decoration:none;margin:0 13px}
 nav a:hover{color:white}
-.hero{
- text-align:center;
- padding:90px 20px;
- background:radial-gradient(ellipse,#381321,#100b0e 70%);
-}
-.hero h2{
- color:#e0bd9c;
- font-size:clamp(27px,5vw,42px);
- font-weight:normal;
- margin-bottom:22px;
-}
-.hero p{
- color:#bda9aa;
- line-height:2;
- max-width:600px;
- margin:auto;
-}
-.rose{
- color:#a84b5d;
- font-size:35px;
- margin-bottom:20px;
-}
-.container{
- max-width:1000px;
- margin:auto;
- padding:65px 22px;
-}
-.section-title{
- text-align:center;
- font-size:34px;
- color:#d6b18b;
- font-weight:normal;
- margin-bottom:15px;
-}
-.description{
- text-align:center;
- color:#a88e94;
- margin-bottom:40px;
-}
-.cards{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
- gap:25px;
-}
-.card{
- display:block;
- text-align:center;
- text-decoration:none;
- background:linear-gradient(145deg,#21151b,#170e13);
- border:1px solid #56303d;
- padding:38px 20px;
- transition:all .35s ease;
-}
-.card:hover{
- transform:translateY(-7px);
- border-color:#d6b18b;
- box-shadow:0 0 25px #74304466;
-}
-.card .flower{
- font-size:27px;
- color:#a94b60;
-}
-.card h3{
- color:#d6b18b;
- font-size:25px;
- font-weight:normal;
- margin:17px 0 12px;
-}
-.card p{
- color:#bca5aa;
- font-style:italic;
- margin-bottom:20px;
-}
-.read{
- color:#d6b18b;
- border-bottom:1px solid #d6b18b;
- padding-bottom:4px;
-}
-.about{
- text-align:center;
- background:#1b1116;
- border-top:1px solid #472a35;
- border-bottom:1px solid #472a35;
- padding:65px 20px;
-}
-.about h2{
- color:#d6b18b;
- font-weight:normal;
- font-size:32px;
- margin-bottom:20px;
-}
-.about p{
- max-width:650px;
- margin:auto;
- line-height:2;
- color:#c0aeb0;
-}
-footer{
- text-align:center;
- padding:35px 15px;
- color:#947b80;
- line-height:2;
-}
-@media(max-width:500px){
- nav a{margin:0 7px;font-size:13px}
- .hero{padding:65px 20px}
-}
+.hero{text-align:center;padding:90px 20px;background:radial-gradient(ellipse,#421524,#100b0e 75%)}
+.hero .rose{font-size:40px;color:#a94b60}
+.hero h2{font-size:clamp(28px,5vw,43px);font-weight:normal;color:#e0bd9c;margin:20px 0}
+.hero p{color:#bda9aa;line-height:2;max-width:600px;margin:auto}
+.container{max-width:1000px;margin:auto;padding:65px 20px}
+h2.section-title{text-align:center;color:#d6b18b;font-weight:normal;font-size:34px;margin-bottom:15px}
+.desc{text-align:center;color:#a88e94;margin-bottom:30px}
+.search{display:block;width:100%;max-width:500px;margin:0 auto 30px;padding:15px;background:#1b1116;border:1px solid #70404b;color:#eee1df;font-family:Georgia;font-size:16px;outline:none}
+.search:focus{border-color:#d6b18b}
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:35px}
+.filters button{background:#21151b;border:1px solid #56303d;color:#d6b18b;padding:10px 17px;cursor:pointer;font-family:Georgia;transition:.3s}
+.filters button:hover,.filters button.active{background:#56303d;border-color:#d6b18b;color:white}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px}
+.card{display:block;text-align:center;text-decoration:none;background:linear-gradient(145deg,#21151b,#170e13);border:1px solid #56303d;padding:35px 20px;transition:.35s}
+.card:hover{transform:translateY(-7px);border-color:#d6b18b;box-shadow:0 0 25px #74304466}
+.card .flower{font-size:30px}
+.card h3{color:#d6b18b;font-size:25px;font-weight:normal;margin:17px 0 12px}
+.card p{color:#bca5aa;font-style:italic;margin-bottom:20px}
+.tag{display:inline-block;color:#c58d92;font-size:13px;margin-bottom:18px}
+.read{display:block;color:#d6b18b}
+.empty{text-align:center;color:#bda9aa;padding:25px;display:none}
+.about{text-align:center;background:#1b1116;border-top:1px solid #472a35;border-bottom:1px solid #472a35;padding:65px 20px}
+.about h2{color:#d6b18b;font-weight:normal;font-size:32px;margin-bottom:20px}
+.about p{max-width:650px;margin:auto;line-height:2;color:#c0aeb0}
+footer{text-align:center;padding:35px;color:#947b80;line-height:2}
+.petal{position:fixed;top:-40px;z-index:10;pointer-events:none;animation:fall linear infinite;opacity:.65}
+@keyframes fall{to{transform:translateY(110vh) rotate(600deg)}}
+@media(max-width:500px){nav a{margin:0 7px;font-size:13px}.hero{padding:65px 15px}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">Bâgînindefteri</div>
-<p class="subtitle">Kalbin sustuğu yerde kelimeler konuşur.</p>
+<h1 class="logo">Bâgînindefteri</h1>
+<p>Kalbin sustuğu yerde kelimeler konuşur.</p>
 </header>
 
 <nav>
@@ -173,43 +61,90 @@ footer{
 <section class="hero" id="anasayfa">
 <div class="rose">❧ ❀ ❧</div>
 <h2>Kelimelerin Sığınağına Hoş Geldin</h2>
-<p>
-Bazı duygular anlatılmaz, yazılır.
-Bazı hikâyeler unutulmaz, dizelere saklanır.
-Burası kalpten dökülen kelimelerin defteri.
-</p>
+<p>Bazı duygular anlatılmaz, yazılır. Bazı hikâyeler unutulmaz, dizelere saklanır. Burası kalpten dökülen kelimelerin defteri.</p>
 </section>
 
 <main class="container" id="siirler">
 <h2 class="section-title">Şiir Defterim</h2>
-<p class="description">Her şiir bir his, her dize ayrı bir hikâye…</p>
+<p class="desc">Her şiir bir his, her dize ayrı bir hikâye…</p>
 
-<div class="cards">
+<input class="search" id="search" type="search" placeholder="Şiirlerimde ara...">
 
-<a class="card" href="gul-yuzlu-kadin.html">
+<div class="filters">
+<button class="active" data-filter="hepsi">Tümü</button>
+<button data-filter="aşk">Aşk</button>
+<button data-filter="hüzün">Hüzün</button>
+<button data-filter="özlem">Özlem</button>
+<button data-filter="anne">Anne</button>
+<button data-filter="hayat">Hayat</button>
+</div>
+
+<div class="cards" id="cards">
+
+<a class="card" href="gul-yuzlu-kadin.html" data-category="anne">
 <div class="flower">🌹</div>
 <h3>Gül Yüzlü Kadın</h3>
 <p>Anneme…</p>
+<span class="tag">Anne</span>
 <span class="read">Şiiri Oku →</span>
 </a>
 
 </div>
+<p class="empty" id="empty">Aradığın şiir henüz bulunamadı.</p>
 </main>
 
 <section class="about" id="hakkimda">
 <h2>Bu Defterin Hikâyesi</h2>
-<p>
-Burası kalbin kelimelere dönüştüğü,
-sevdanın, hüznün ve özlemin dizelere sığındığı bir yer.
-Her satırda biraz ben, biraz sen, biraz da hayat var.
-</p>
-<div class="rose" style="margin-top:25px">❦</div>
+<p>Burası kalbin kelimelere dönüştüğü, sevdanın, hüznün ve özlemin dizelere sığındığı bir yer. Her satırda biraz ben, biraz sen, biraz da hayat var.</p>
+<div style="color:#a94b60;font-size:30px;margin-top:25px">❦</div>
 </section>
 
 <footer>
-<p>© 2026 Bâgînindefteri</p>
+© 2026 Bâgînindefteri
+<p>— Bâgî</p>
 <p>Sevgiyle yazılan her kelimeye… 🌹</p>
 </footer>
+
+<script>
+const search=document.getElementById("search");
+const buttons=document.querySelectorAll(".filters button");
+const cards=document.querySelectorAll(".card");
+const empty=document.getElementById("empty");
+let category="hepsi";
+
+function filterCards(){
+ let count=0;
+ const word=search.value.toLocaleLowerCase("tr");
+ cards.forEach(card=>{
+  const title=card.innerText.toLocaleLowerCase("tr");
+  const cat=card.dataset.category;
+  const visible=(category==="hepsi"||category===cat)&&title.includes(word);
+  card.style.display=visible?"block":"none";
+  if(visible)count++;
+ });
+ empty.style.display=count?"none":"block";
+}
+buttons.forEach(button=>{
+ button.addEventListener("click",()=>{
+  category=button.dataset.filter;
+  buttons.forEach(b=>b.classList.remove("active"));
+  button.classList.add("active");
+  filterCards();
+ });
+});
+search.addEventListener("input",filterCards);
+
+for(let i=0;i<12;i++){
+ const petal=document.createElement("div");
+ petal.className="petal";
+ petal.textContent="🌹";
+ petal.style.left=Math.random()*100+"%";
+ petal.style.animationDuration=(12+Math.random()*15)+"s";
+ petal.style.animationDelay=(-Math.random()*20)+"s";
+ petal.style.fontSize=(10+Math.random()*12)+"px";
+ document.body.appendChild(petal);
+}
+</script>
 
 </body>
 </html>
