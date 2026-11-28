@@ -54,10 +54,22 @@ main{
  box-shadow:0 0 35px #4b152533;
 }
 .poem{
- color:#eee1df;
- font-size:19px;
- line-height:2.2;
- white-space:pre-line;
+  color:#eee1df;
+  font-size:20px;
+  line-height:2.4;
+  white-space:pre-line;
+  max-width:750px;
+  margin:35px auto;
+  padding:0 20px;
+  letter-spacing:.2px;
+}
+
+@media(max-width:600px){
+  .poem{
+    font-size:17px;
+    line-height:2.2;
+    padding:0 18px;
+  }
 }
 .note{
  margin-top:55px;
