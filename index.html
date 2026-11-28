@@ -4,110 +4,212 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bâgînindefteri</title>
+<title>Bâgînindefteri | Kelimelerin Sığınağı</title>
 <style>
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{
- margin:0;
  background:#100b0e;
  color:#eee1df;
  font-family:Georgia,serif;
 }
 header{
+ background:linear-gradient(135deg,#100b0e,#3b101e);
  text-align:center;
- padding:65px 20px 35px;
- background:linear-gradient(135deg,#170d12,#390f1d);
- border-bottom:1px solid #70404b;
+ padding:85px 20px 65px;
+ border-bottom:1px solid #76505a;
 }
-h1{
- font-size:clamp(38px,8vw,65px);
+.logo{
  color:#d6b18b;
+ font-size:clamp(42px,8vw,75px);
  font-weight:normal;
  letter-spacing:3px;
- margin:0;
 }
-header p{
- color:#c7a5a5;
+.subtitle{
+ color:#c6a0a5;
  font-style:italic;
+ margin-top:18px;
  letter-spacing:2px;
 }
 nav{
+ position:sticky;
+ top:0;
+ z-index:5;
+ background:#170e13;
  text-align:center;
- padding:20px;
- border-bottom:1px solid #38232b;
+ padding:18px 10px;
+ border-bottom:1px solid #472a35;
 }
 nav a{
  color:#d6b18b;
  text-decoration:none;
- margin:0 12px;
- display:inline-block;
- padding:8px 0;
+ margin:0 14px;
+ font-size:15px;
+ transition:.3s;
 }
 nav a:hover{color:white}
-main{
- max-width:850px;
- margin:65px auto;
- padding:0 22px;
+.hero{
+ text-align:center;
+ padding:90px 20px;
+ background:radial-gradient(ellipse,#381321,#100b0e 70%);
 }
-h2{
- color:#c99a83;
+.hero h2{
+ color:#e0bd9c;
+ font-size:clamp(27px,5vw,42px);
  font-weight:normal;
- text-align:center;
- font-size:30px;
+ margin-bottom:22px;
 }
-.poem{
- background:#1b1116;
- border:1px solid #452b35;
- padding:30px;
- margin:30px 0;
- text-align:center;
+.hero p{
+ color:#bda9aa;
  line-height:2;
+ max-width:600px;
+ margin:auto;
 }
-.poem h3{color:#d6b18b;font-weight:normal}
+.rose{
+ color:#a84b5d;
+ font-size:35px;
+ margin-bottom:20px;
+}
+.container{
+ max-width:1000px;
+ margin:auto;
+ padding:65px 22px;
+}
+.section-title{
+ text-align:center;
+ font-size:34px;
+ color:#d6b18b;
+ font-weight:normal;
+ margin-bottom:15px;
+}
+.description{
+ text-align:center;
+ color:#a88e94;
+ margin-bottom:40px;
+}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:25px;
+}
+.card{
+ display:block;
+ text-align:center;
+ text-decoration:none;
+ background:linear-gradient(145deg,#21151b,#170e13);
+ border:1px solid #56303d;
+ padding:38px 20px;
+ transition:all .35s ease;
+}
+.card:hover{
+ transform:translateY(-7px);
+ border-color:#d6b18b;
+ box-shadow:0 0 25px #74304466;
+}
+.card .flower{
+ font-size:27px;
+ color:#a94b60;
+}
+.card h3{
+ color:#d6b18b;
+ font-size:25px;
+ font-weight:normal;
+ margin:17px 0 12px;
+}
+.card p{
+ color:#bca5aa;
+ font-style:italic;
+ margin-bottom:20px;
+}
+.read{
+ color:#d6b18b;
+ border-bottom:1px solid #d6b18b;
+ padding-bottom:4px;
+}
+.about{
+ text-align:center;
+ background:#1b1116;
+ border-top:1px solid #472a35;
+ border-bottom:1px solid #472a35;
+ padding:65px 20px;
+}
+.about h2{
+ color:#d6b18b;
+ font-weight:normal;
+ font-size:32px;
+ margin-bottom:20px;
+}
+.about p{
+ max-width:650px;
+ margin:auto;
+ line-height:2;
+ color:#c0aeb0;
+}
 footer{
  text-align:center;
- padding:35px;
+ padding:35px 15px;
  color:#947b80;
- border-top:1px solid #38232b;
+ line-height:2;
+}
+@media(max-width:500px){
+ nav a{margin:0 7px;font-size:13px}
+ .hero{padding:65px 20px}
 }
 </style>
 </head>
 <body>
+
 <header>
-<h1>Bâgînindefteri</h1>
-<p>Kalbin sustuğu yerde kelimeler konuşur.</p>
+<div class="logo">Bâgînindefteri</div>
+<p class="subtitle">Kalbin sustuğu yerde kelimeler konuşur.</p>
 </header>
+
 <nav>
 <a href="#anasayfa">Ana Sayfa</a>
 <a href="#siirler">Şiirlerim</a>
 <a href="#hakkimda">Hakkımda</a>
 </nav>
-<main id="anasayfa">
-<h2>Biraz aşk, biraz hüzün...</h2>
-<p style="text-align:center;color:#bda9aa;line-height:2">
-Her kelimenin ardında bir his, her şiirin içinde saklı bir hikâye vardır.
+
+<section class="hero" id="anasayfa">
+<div class="rose">❧ ❀ ❧</div>
+<h2>Kelimelerin Sığınağına Hoş Geldin</h2>
+<p>
+Bazı duygular anlatılmaz, yazılır.
+Bazı hikâyeler unutulmaz, dizelere saklanır.
+Burası kalpten dökülen kelimelerin defteri.
 </p>
-<section id="siirler">
-<h2>Şiir Defterim</h2>
- <div class="poem">
+</section>
+
+<main class="container" id="siirler">
+<h2 class="section-title">Şiir Defterim</h2>
+<p class="description">Her şiir bir his, her dize ayrı bir hikâye…</p>
+
+<div class="cards">
+
+<a class="card" href="gul-yuzlu-kadin.html">
+<div class="flower">🌹</div>
 <h3>Gül Yüzlü Kadın</h3>
-<p>Anneme… 🌹</p>
-<a href="gul-yuzlu-kadin.html">Şiiri Oku</a>
+<p>Anneme…</p>
+<span class="read">Şiiri Oku →</span>
+</a>
+
 </div>
-<div class="poem">
-<h3>İlk Şiirim</h3>
-<p>Buraya kendi şiirini yazabilirsin...</p>
-</div>
-</section>
-<section id="hakkimda">
-<h2>Hakkımda</h2>
-<p style="text-align:center;line-height:2">
-Burası kelimelerin sığınağı, hislerin satırlara dönüştüğü bir defter.
-</p>
-</section>
 </main>
+
+<section class="about" id="hakkimda">
+<h2>Bu Defterin Hikâyesi</h2>
+<p>
+Burası kalbin kelimelere dönüştüğü,
+sevdanın, hüznün ve özlemin dizelere sığındığı bir yer.
+Her satırda biraz ben, biraz sen, biraz da hayat var.
+</p>
+<div class="rose" style="margin-top:25px">❦</div>
+</section>
+
 <footer>
-© 2026 Bâgînindefteri · Tüm hakları saklıdır.
+<p>© 2026 Bâgînindefteri</p>
+<p>Sevgiyle yazılan her kelimeye… 🌹</p>
 </footer>
+
 </body>
 </html>
