@@ -6,40 +6,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gül Yüzlü Kadın | Bâgînindefteri</title>
 <style>
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 body{
- margin:0;
  background:#100b0e;
  color:#eee1df;
  font-family:Georgia,serif;
 }
 header{
  text-align:center;
- padding:45px 15px;
- background:linear-gradient(135deg,#170d12,#390f1d);
- border-bottom:1px solid #70404b;
+ padding:25px;
+ background:#170e13;
+ border-bottom:1px solid #56303d;
 }
 header a{
  color:#d6b18b;
  text-decoration:none;
 }
-main{
- max-width:720px;
- margin:55px auto;
- padding:35px 25px;
+header a:hover{color:white}
+.hero{
  text-align:center;
+ padding:55px 20px 25px;
+ background:radial-gradient(ellipse,#421524,#100b0e 75%);
+}
+.rose{
+ color:#a94b60;
+ font-size:43px;
+ margin-bottom:18px;
 }
 h1{
  color:#d6b18b;
- font-size:42px;
+ font-size:clamp(35px,7vw,52px);
  font-weight:normal;
 }
 .subtitle{
- color:#b98c91;
+ color:#c49a9e;
  font-style:italic;
- margin-bottom:45px;
+ margin-top:15px;
+ font-size:18px;
+}
+main{
+ max-width:720px;
+ margin:30px auto 70px;
+ padding:35px 25px;
+ text-align:center;
+ background:linear-gradient(145deg,#1d1218,#140d11);
+ border:1px solid #56303d;
+ box-shadow:0 0 35px #4b152533;
 }
 .poem{
+ color:#eee1df;
  font-size:19px;
  line-height:2.2;
  white-space:pre-line;
@@ -48,24 +63,39 @@ h1{
  margin-top:55px;
  color:#d6b18b;
  font-style:italic;
- font-size:18px;
+ font-size:19px;
+}
+.flower{
+ color:#a94b60;
+ font-size:27px;
+ margin-top:30px;
 }
 footer{
  text-align:center;
- padding:30px;
+ padding:30px 15px;
  color:#947b80;
  border-top:1px solid #38232b;
+ line-height:2;
+}
+@media(max-width:500px){
+ main{margin:20px 12px 45px;padding:28px 15px}
+ .poem{font-size:17px}
 }
 </style>
 </head>
 <body>
+
 <header>
 <a href="index.html">← Ana Sayfaya Dön</a>
 </header>
-<main>
+
+<section class="hero">
+<div class="rose">🌹</div>
 <h1>Gül Yüzlü Kadın</h1>
 <p class="subtitle">Anneme…</p>
+</section>
 
+<main>
 <div class="poem">Canıma can katan,
 İyiliği emredip kötülüğü yasaklayan,
 Ayaklarının altı cennet olan,
@@ -91,12 +121,18 @@ Seni anlatacak kadar güzel söz yok heybemde.
 Zaten şiir yazılmaz anneye,
 Allah tarafından yazılmış bir şiirdir anne.</div>
 
+<div class="flower">❦</div>
+
 <div class="note">
-İlk aşkım anneme, sevgilerle… 🌹
+İlk aşkım anneme, sevgilerle…
 </div>
 </main>
+
 <footer>
 Bâgînindefteri
+<br>
+Sevgiyle yazılan her kelimeye… 🌹
 </footer>
+
 </body>
 </html>
