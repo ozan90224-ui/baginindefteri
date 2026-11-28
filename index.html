@@ -40,8 +40,25 @@ h2.section-title{text-align:center;color:#d6b18b;font-weight:normal;font-size:34
 .about h2{color:#d6b18b;font-weight:normal;font-size:32px;margin-bottom:20px}
 .about p{max-width:650px;margin:auto;line-height:2;color:#c0aeb0}
 footer{text-align:center;padding:35px;color:#947b80;line-height:2}
-.petal{position:fixed;top:-40px;z-index:10;pointer-events:none;animation:fall linear infinite;opacity:.65}
-@keyframes fall{to{transform:translateY(110vh) rotate(600deg)}}
+.petal{
+  position:fixed;
+  top:-40px;
+  z-index:10;
+  pointer-events:none;
+  width:var(--size);
+  height:calc(var(--size) * 1.5);
+  background:linear-gradient(135deg,#8b001d,#d42b4b 55%,#5b0015);
+  border-radius:100% 0 100% 0;
+  box-shadow:inset 2px 2px 4px #ff7180;
+  opacity:.8;
+  animation:fall linear infinite;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh) rotate(760deg);
+  }
+}
 @media(max-width:500px){nav a{margin:0 7px;font-size:13px}.hero{padding:65px 15px}}
 </style>
 </head>
@@ -133,18 +150,13 @@ buttons.forEach(button=>{
  });
 });
 search.addEventListener("input",filterCards);
-
-for(let i=0;i<12;i++){
+for(let i=0;i<24;i++){
  const petal=document.createElement("div");
  petal.className="petal";
- petal.textContent="🌹";
  petal.style.left=Math.random()*100+"%";
  petal.style.animationDuration=(12+Math.random()*15)+"s";
  petal.style.animationDelay=(-Math.random()*20)+"s";
- petal.style.fontSize=(10+Math.random()*12)+"px";
+ petal.style.setProperty("--size",(12+Math.random()*18)+"px");
+ petal.style.setProperty("--turn",Math.random()*360+"deg");
  document.body.appendChild(petal);
 }
-</script>
-
-</body>
-</html>
